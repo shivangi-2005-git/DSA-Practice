@@ -260,6 +260,7 @@ Practice programs for Data Structures and Algorithms in C++.
 | ------- |
 | [0175-combine-two-tables](https://github.com/shivangi-2005-git/DSA-Practice/tree/master/0175-combine-two-tables) |
 | [0176-second-highest-salary](https://github.com/shivangi-2005-git/DSA-Practice/tree/master/0176-second-highest-salary) |
+| [0177-nth-highest-salary](https://github.com/shivangi-2005-git/DSA-Practice/tree/master/0177-nth-highest-salary) |
 | [0181-employees-earning-more-than-their-managers](https://github.com/shivangi-2005-git/DSA-Practice/tree/master/0181-employees-earning-more-than-their-managers) |
 | [0182-duplicate-emails](https://github.com/shivangi-2005-git/DSA-Practice/tree/master/0182-duplicate-emails) |
 | [0577-employee-bonus](https://github.com/shivangi-2005-git/DSA-Practice/tree/master/0577-employee-bonus) |
